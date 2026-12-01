@@ -1,4 +1,4 @@
-# Student-Performance-Data-Analysis-
+# Student-Performance-Data-Analysis
 Student Performance Data Analysis Using Python
 
 1. Project Introduction
