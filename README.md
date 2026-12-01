@@ -204,28 +204,3 @@ By using NumPy, Pandas, and Matplotlib, the project successfully performs data l
 This project helped develop practical knowledge of Python programming, data manipulation, data cleaning, and data visualization.
 
 It also demonstrates how data analysis can support better understanding of student academic performance.
-
----
-
-12. Future Enhancements
-
-The project can be improved in the future by adding:
-
-- Interactive student performance dashboards.
-- Subject-wise performance comparisons.
-- Attendance and academic performance analysis.
-- More advanced statistical analysis.
-- Predictive analysis using machine learning.
-
----
-
-13. Author Information
-
-Name: Priyadharshini
-
-Project: Student Performance Data Analysis
-
-Domain: Data Analysis using Python
-
-Tools: Python, NumPy, Pandas, Matplotlib, and Google Colab
-
